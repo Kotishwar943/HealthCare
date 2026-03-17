@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "PatientService.Controllers.PatientController",
+    "Method": "RegisterPatient",
+    "RelativePath": "api/Patient/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "PatientService.DTOs.PatientRegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
